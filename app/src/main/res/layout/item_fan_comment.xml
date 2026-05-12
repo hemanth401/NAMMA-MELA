@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/margin_sm"
+    android:layout_marginVertical="@dimen/margin_xs"
+    app:cardBackgroundColor="@color/comment_bg"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/margin_md">
+
+        <!-- Author and Time Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Author initial circle -->
+            <TextView
+                android:id="@+id/tvAuthorInitial"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_maroon_pill"
+                android:gravity="center"
+                android:textColor="@color/gold_primary"
+                android:textSize="@dimen/text_body_small"
+                android:textStyle="bold"
+                tools:text="R" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/margin_sm"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvAuthorName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_body_small"
+                    android:textStyle="bold"
+                    tools:text="Ravi" />
+
+                <TextView
+                    android:id="@+id/tvTimestamp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_hint"
+                    android:textSize="@dimen/text_caption"
+                    tools:text="2 hours ago" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Comment Text -->
+        <TextView
+            android:id="@+id/tvComment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_sm"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body_small"
+            android:lineSpacingMultiplier="1.3"
+            tools:text="What an amazing performance! 👏" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

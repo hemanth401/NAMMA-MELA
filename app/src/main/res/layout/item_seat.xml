@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="@dimen/seat_size"
+    android:layout_height="@dimen/seat_size"
+    android:layout_margin="@dimen/seat_margin">
+
+    <TextView
+        android:id="@+id/tvSeatLabel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/seat_available"
+        android:gravity="center"
+        android:textColor="@color/text_on_gold"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        tools:text="A1" />
+
+</FrameLayout>

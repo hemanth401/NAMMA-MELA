@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">నమ్మ మేళా</string>
+    <string name="home">హోమ్</string>
+    <string name="cast">నటులు</string>
+    <string name="seats">సీట్లు</string>
+    <string name="fan_wall">ఫ్యాన్ వాల్</string>
+    <string name="admin">నిర్వాహకుడు</string>
+    <string name="bookings">టిక్కెట్లు</string>
+    <string name="tonights_play">ఈ రాత్రి నాటకం</string>
+    <string name="live_tonight">🔴 ఈ రాత్రి లైవ్</string>
+    <string name="book_now">ఇప్పుడు బుక్ చేయండి</string>
+    <string name="view_cast">నటులను చూడండి</string>
+    <string name="seats_available">సీట్లు అందుబాటులో</string>
+    <string name="select_seats">మీ సీట్లను ఎంచుకోండి</string>
+    <string name="seats_booked_format">%d / %d బుక్</string>
+    <string name="available">అందుబాటులో</string>
+    <string name="selected">ఎంపిక</string>
+    <string name="booked">బుక్</string>
+    <string name="confirm_booking">బుకింగ్ నిర్ధారించండి</string>
+    <string name="cancel">రద్దు</string>
+    <string name="seat_already_booked">ఈ సీటు ఇప్పటికే బుక్ అయింది</string>
+    <string name="no_seats_available">సీట్లు అందుబాటులో లేవు</string>
+    <string name="enter_your_name">మీ పేరు నమోదు చేయండి</string>
+    <string name="booking_confirmed">బుకింగ్ నిర్ధారించబడింది!</string>
+    <string name="guest">అతిథి</string>
+    <string name="show_time_label">షో సమయం</string>
+    <string name="seats_label">సీట్లు</string>
+    <string name="venue_label">ప్రదేశం</string>
+    <string name="share_ticket">📤 టిక్కెట్ షేర్</string>
+    <string name="back_to_home">🏠 హోమ్‌కు</string>
+    <string name="booking_history_title">నా టిక్కెట్లు</string>
+    <string name="no_bookings_yet">🎫 ఇంకా బుకింగ్ లేదు</string>
+    <string name="fan_wall_title">ఫ్యాన్ వాల్</string>
+    <string name="fan_wall_subtitle">చప్పట్లు పంచుకోండి! 👏</string>
+    <string name="your_name">మీ పేరు</string>
+    <string name="write_comment">మీ సమీక్ష రాయండి…</string>
+    <string name="send">పంపు</string>
+    <string name="no_comments_yet">👏 మొదటి ఫ్యాన్ అవ్వండి!</string>
+    <string name="comment_posted">సమీక్ష పోస్ట్ అయింది! 👏</string>
+    <string name="admin_login_title">నిర్వాహక ప్రవేశం</string>
+    <string name="unlock">🔓 అన్‌లాక్</string>
+    <string name="wrong_pin">తప్పు PIN</string>
+    <string name="saved_successfully">✅ సేవ్ అయింది!</string>
+    <string name="change_language">🌐 భాష మార్చండి</string>
+    <string name="select_language">భాషను ఎంచుకోండి</string>
+</resources>

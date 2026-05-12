@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.nammamela.ui.home.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_cast"
+        android:name="com.nammamela.ui.cast.CastFragment"
+        android:label="@string/cast"
+        tools:layout="@layout/fragment_cast">
+        <action
+            android:id="@+id/action_cast_to_detail"
+            app:destination="@id/navigation_cast_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_cast_detail"
+        android:name="com.nammamela.ui.cast.CastDetailFragment"
+        android:label="Cast Detail"
+        tools:layout="@layout/fragment_cast_detail">
+        <argument
+            android:name="castId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_seats"
+        android:name="com.nammamela.ui.seatmap.SeatMapFragment"
+        android:label="@string/seats"
+        tools:layout="@layout/fragment_seat_map">
+        <action
+            android:id="@+id/action_seats_to_booking_confirmation"
+            app:destination="@id/navigation_booking_confirmation" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_booking_confirmation"
+        android:name="com.nammamela.ui.booking.BookingConfirmationFragment"
+        android:label="Booking Confirmed">
+        <argument
+            android:name="bookingId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_bookings"
+        android:name="com.nammamela.ui.booking.BookingHistoryFragment"
+        android:label="@string/bookings"
+        tools:layout="@layout/fragment_booking_history">
+        <action
+            android:id="@+id/action_bookings_to_booking_confirmation"
+            app:destination="@id/navigation_booking_confirmation" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_fan_wall"
+        android:name="com.nammamela.ui.fanwall.FanWallFragment"
+        android:label="@string/fan_wall"
+        tools:layout="@layout/fragment_fan_wall" />
+
+    <fragment
+        android:id="@+id/navigation_admin"
+        android:name="com.nammamela.ui.admin.AdminContainerFragment"
+        android:label="@string/admin" />
+
+</navigation>

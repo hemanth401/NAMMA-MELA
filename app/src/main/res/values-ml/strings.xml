@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">നമ്മ മേള</string>
+    <string name="home">ഹോം</string>
+    <string name="cast">കലാകാരന്മാർ</string>
+    <string name="seats">സീറ്റുകൾ</string>
+    <string name="fan_wall">ആരാധക ചുവര്</string>
+    <string name="admin">അഡ്മിൻ</string>
+    <string name="bookings">ടിക്കറ്റുകൾ</string>
+    <string name="tonights_play">ഇന്നത്തെ നാടകം</string>
+    <string name="live_tonight">🔴 ഇന്ന് രാത്രി ലൈവ്</string>
+    <string name="book_now">ഇപ്പോൾ ബുക്ക് ചെയ്യുക</string>
+    <string name="view_cast">കലാകാരന്മാരെ കാണുക</string>
+    <string name="seats_available">സീറ്റുകൾ ലഭ്യം</string>
+    <string name="select_seats">നിങ്ങളുടെ സീറ്റുകൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="seats_booked_format">%d / %d ബുക്ക്</string>
+    <string name="available">ലഭ്യം</string>
+    <string name="selected">തിരഞ്ഞെടുത്തത്</string>
+    <string name="booked">ബുക്ക്</string>
+    <string name="confirm_booking">ബുക്കിംഗ് സ്ഥിരീകരിക്കുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+    <string name="seat_already_booked">ഈ സീറ്റ് ഇതിനകം ബുക്ക് ചെയ്തു</string>
+    <string name="no_seats_available">സീറ്റുകൾ ലഭ്യമല്ല</string>
+    <string name="enter_your_name">നിങ്ങളുടെ പേര് നൽകുക</string>
+    <string name="booking_confirmed">ബുക്കിംഗ് സ്ഥിരീകരിച്ചു!</string>
+    <string name="guest">അതിഥി</string>
+    <string name="show_time_label">ഷോ സമയം</string>
+    <string name="seats_label">സീറ്റുകൾ</string>
+    <string name="venue_label">സ്ഥലം</string>
+    <string name="share_ticket">📤 ടിക്കറ്റ് പങ്കിടുക</string>
+    <string name="back_to_home">🏠 ഹോമിലേക്ക്</string>
+    <string name="booking_history_title">എന്റെ ടിക്കറ്റുകൾ</string>
+    <string name="no_bookings_yet">🎫 ഇതുവരെ ബുക്കിംഗ് ഇല്ല</string>
+    <string name="fan_wall_title">ആരാധക ചുവര്</string>
+    <string name="fan_wall_subtitle">കയ്യടി പങ്കിടൂ! 👏</string>
+    <string name="your_name">നിങ്ങളുടെ പേര്</string>
+    <string name="write_comment">അവലോകനം എഴുതുക…</string>
+    <string name="send">അയയ്ക്കുക</string>
+    <string name="no_comments_yet">👏 ആദ്യ ആരാധകനാകൂ!</string>
+    <string name="comment_posted">അവലോകനം പോസ്റ്റ് ചെയ്തു! 👏</string>
+    <string name="admin_login_title">അഡ്മിൻ ആക്സസ്</string>
+    <string name="unlock">🔓 അൺലോക്ക്</string>
+    <string name="wrong_pin">തെറ്റായ PIN</string>
+    <string name="saved_successfully">✅ സേവ് ചെയ്തു!</string>
+    <string name="change_language">🌐 ഭാഷ മാറ്റുക</string>
+    <string name="select_language">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+</resources>

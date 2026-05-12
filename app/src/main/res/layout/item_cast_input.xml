@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/rounded_card"
+    android:padding="@dimen/margin_md"
+    android:layout_marginBottom="@dimen/margin_sm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvCastIndex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gold_primary"
+            android:textSize="@dimen/text_body_small"
+            android:textStyle="bold"
+            tools:text="Cast #1" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnRemove"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/remove"
+            android:src="@android:drawable/ic_delete"
+            android:padding="4dp" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etCastName"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/margin_sm"
+        android:background="@drawable/bg_input_field"
+        android:hint="@string/actor_name_hint"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="@dimen/margin_md"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:textSize="@dimen/text_body_small"
+        android:importantForAutofill="no" />
+
+    <EditText
+        android:id="@+id/etCastRole"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/margin_sm"
+        android:background="@drawable/bg_input_field"
+        android:hint="@string/actor_role_hint"
+        android:inputType="text"
+        android:paddingHorizontal="@dimen/margin_md"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:textSize="@dimen/text_body_small"
+        android:importantForAutofill="no" />
+
+    <EditText
+        android:id="@+id/etCastPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_height"
+        android:layout_marginTop="@dimen/margin_sm"
+        android:background="@drawable/bg_input_field"
+        android:hint="@string/actor_photo_hint"
+        android:inputType="textUri"
+        android:paddingHorizontal="@dimen/margin_md"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:textSize="@dimen/text_body_small"
+        android:importantForAutofill="no" />
+
+</LinearLayout>

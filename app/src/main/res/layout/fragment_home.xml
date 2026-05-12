@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- HERO BANNER with ViewPager2             -->
+        <!-- ═══════════════════════════════════════ -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/poster_height">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/vpBanner"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <!-- Top bar: badge + icons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/margin_md"
+                android:paddingTop="@dimen/margin_md">
+
+                <!-- Live badge -->
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/live_tonight"
+                    android:textColor="@color/error_red"
+                    android:textSize="@dimen/text_caption"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1" />
+
+                <!-- Language Selector -->
+                <ImageButton
+                    android:id="@+id/btnLanguage"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/change_language"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_language"
+                    app:tint="@color/text_secondary" />
+
+                <!-- Admin -->
+                <ImageButton
+                    android:id="@+id/btnAdmin"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/admin"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_admin"
+                    app:tint="@color/text_secondary" />
+            </LinearLayout>
+
+            <!-- Banner dot indicators -->
+            <LinearLayout
+                android:id="@+id/llDotIndicator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="@dimen/margin_sm"
+                android:orientation="horizontal" />
+
+        </FrameLayout>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- PLAY INFO CARD (overlapping banner)     -->
+        <!-- ═══════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_md"
+            android:layout_marginTop="-24dp"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="6dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md">
+
+                <TextView
+                    android:id="@+id/tvPlayName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/text_title"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-medium"
+                    tools:text="Sangeetha Sowbhagya" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvVenue"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/text_body_small"
+                        tools:text="📍 Village Mela Ground" />
+
+                    <TextView
+                        android:id="@+id/tvSeatCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_gold_pill"
+                        android:paddingHorizontal="@dimen/margin_md"
+                        android:paddingVertical="@dimen/margin_xs"
+                        android:textColor="@color/text_on_gold"
+                        android:textSize="@dimen/text_caption"
+                        android:textStyle="bold"
+                        tools:text="85 seats left" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- INFO CHIPS ROW                          -->
+        <!-- ═══════════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/margin_md"
+            android:paddingTop="@dimen/margin_md"
+            android:baselineAligned="false">
+
+            <!-- Show Time -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/rounded_card"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md"
+                android:layout_marginEnd="@dimen/margin_sm">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🕗"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/tvShowTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_xs"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    tools:text="7:30 PM" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/show_time_label"
+                    android:textColor="@color/text_hint"
+                    android:textSize="@dimen/text_caption" />
+            </LinearLayout>
+
+            <!-- Duration -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/rounded_card"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md"
+                android:layout_marginHorizontal="@dimen/margin_xs">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏱️"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/tvDuration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_xs"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    tools:text="3 Hours" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/duration_label"
+                    android:textColor="@color/text_hint"
+                    android:textSize="@dimen/text_caption" />
+            </LinearLayout>
+
+            <!-- Seats -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/rounded_card"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md"
+                android:layout_marginStart="@dimen/margin_sm">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💺"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/tvSeatCountChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_xs"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    tools:text="85/100" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/seats_available"
+                    android:textColor="@color/text_hint"
+                    android:textSize="@dimen/text_caption" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- SYNOPSIS SECTION with left accent       -->
+        <!-- ═══════════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_md"
+            android:layout_marginTop="@dimen/margin_md"
+            android:background="@drawable/bg_accent_border_left"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/margin_md"
+            android:paddingEnd="@dimen/margin_md"
+            android:paddingVertical="@dimen/margin_md">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ai_synopsis"
+                android:textColor="@color/gold_primary"
+                android:textSize="@dimen/text_body_small"
+                android:textStyle="bold"
+                android:layout_marginBottom="@dimen/margin_sm" />
+
+            <TextView
+                android:id="@+id/tvSynopsis"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body_small"
+                android:lineSpacingMultiplier="1.5"
+                tools:text="A mesmerizing tale of love and destiny..." />
+        </LinearLayout>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- ACTION BUTTONS                          -->
+        <!-- ═══════════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/margin_md"
+            android:paddingTop="@dimen/margin_md"
+            android:paddingBottom="@dimen/margin_lg">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBookNow"
+                style="@style/NammaMela.Button.Gold"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/margin_sm"
+                android:text="@string/book_now" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewCast"
+                style="@style/NammaMela.Button.Outline"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/margin_sm"
+                android:text="@string/view_cast" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

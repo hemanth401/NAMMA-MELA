@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/ivSlideImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="Banner slide"
+        tools:src="@color/accent_blue" />
+
+    <!-- Dark gradient overlay for readability -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/poster_gradient_overlay" />
+
+    <!-- Slide content overlay -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/margin_lg"
+        android:paddingBottom="@dimen/margin_xl">
+
+        <TextView
+            android:id="@+id/tvSlideLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_gold_pill"
+            android:paddingHorizontal="@dimen/margin_md"
+            android:paddingVertical="@dimen/margin_xs"
+            android:textColor="@color/text_on_gold"
+            android:textSize="@dimen/text_caption"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            tools:text="TONIGHT'S PLAY" />
+
+        <TextView
+            android:id="@+id/tvSlideTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_sm"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title_large"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:shadowColor="#80000000"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            tools:text="Sangeetha Sowbhagya" />
+
+        <TextView
+            android:id="@+id/tvSlideSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_xs"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_body_small"
+            tools:text="A mesmerizing tale of love and destiny" />
+
+    </LinearLayout>
+
+</FrameLayout>

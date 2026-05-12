@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_curtain_gradient"
+            android:padding="@dimen/margin_md"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/admin_panel_title"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_title"
+                    android:textStyle="bold"
+                    android:fontFamily="serif" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Manage your show"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_body_small"
+                    android:layout_marginTop="@dimen/margin_xs" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                style="@style/NammaMela.Button.Outline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/logout"
+                android:textSize="@dimen/text_body_small" />
+        </LinearLayout>
+
+        <!-- Update Play Section -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin_md"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="@dimen/card_elevation">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎬 Update Play Details"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="@dimen/margin_md" />
+
+                <EditText
+                    android:id="@+id/etPlayName"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_height"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/play_name_hint"
+                    android:inputType="text"
+                    android:paddingHorizontal="@dimen/margin_md"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
+                    android:textSize="@dimen/text_body_small"
+                    android:importantForAutofill="no" />
+
+                <EditText
+                    android:id="@+id/etPosterUrl"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_height"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/poster_url_hint"
+                    android:inputType="textUri"
+                    android:paddingHorizontal="@dimen/margin_md"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
+                    android:textSize="@dimen/text_body_small"
+                    android:importantForAutofill="no" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/etDuration"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/input_height"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="@dimen/margin_sm"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/duration_hint"
+                        android:inputType="text"
+                        android:paddingHorizontal="@dimen/margin_md"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_hint"
+                        android:textSize="@dimen/text_body_small"
+                        android:importantForAutofill="no" />
+
+                    <EditText
+                        android:id="@+id/etShowTime"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/input_height"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/show_time_hint"
+                        android:inputType="text"
+                        android:paddingHorizontal="@dimen/margin_md"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_hint"
+                        android:textSize="@dimen/text_body_small"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/etVenue"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_height"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/venue_hint"
+                    android:inputType="text"
+                    android:paddingHorizontal="@dimen/margin_md"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
+                    android:textSize="@dimen/text_body_small"
+                    android:importantForAutofill="no" />
+
+                <!-- AI Synopsis Generator -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGenerateSynopsis"
+                    style="@style/NammaMela.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_md"
+                    android:text="@string/generate_synopsis" />
+
+                <TextView
+                    android:id="@+id/tvSynopsisPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_body_small"
+                    android:fontFamily="serif"
+                    android:lineSpacingMultiplier="1.3"
+                    android:visibility="gone"
+                    tools:text="AI generated synopsis..." />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSavePlay"
+                    style="@style/NammaMela.Button.Gold"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_marginTop="@dimen/margin_md"
+                    android:text="💾 Save Play Details" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Update Cast Section -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_md"
+            android:layout_marginBottom="@dimen/margin_md"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="@dimen/card_elevation">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎭 Update Cast"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="@dimen/margin_md" />
+
+                <!-- Cast member inputs will be added dynamically -->
+                <LinearLayout
+                    android:id="@+id/llCastInputs"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAddCastMember"
+                    style="@style/NammaMela.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:text="@string/add_cast_member" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSaveCast"
+                    style="@style/NammaMela.Button.Gold"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_marginTop="@dimen/margin_md"
+                    android:text="💾 Save Cast" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Management Actions -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_md"
+            android:layout_marginBottom="@dimen/margin_lg"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="@dimen/card_elevation">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚙️ Management"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="@dimen/margin_md" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnResetSeats"
+                    style="@style/NammaMela.Button.Maroon"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:text="🔄 Reset Seat Map" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnClearFanWall"
+                    style="@style/NammaMela.Button.Maroon"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:text="🧹 Clear Fan Wall" />
+
+                <!-- Change PIN -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_md"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <EditText
+                        android:id="@+id/etNewPin"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/input_height"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/new_pin_hint"
+                        android:inputType="numberPassword"
+                        android:maxLength="6"
+                        android:paddingHorizontal="@dimen/margin_md"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_hint"
+                        android:textSize="@dimen/text_body_small"
+                        android:importantForAutofill="no" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnChangePin"
+                        style="@style/NammaMela.Button.Outline"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/margin_sm"
+                        android:text="@string/change_pin" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Data Export Section -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_md"
+            android:layout_marginBottom="@dimen/margin_md"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="@dimen/card_elevation">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📊 Data Export"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="@dimen/margin_md" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnExportBookings"
+                    style="@style/NammaMela.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/export_bookings_csv" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnExportFanWall"
+                    style="@style/NammaMela.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:text="@string/export_fanwall_csv" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnExportCast"
+                    style="@style/NammaMela.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_sm"
+                    android:text="@string/export_cast_csv" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Language Section -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_md"
+            android:layout_marginBottom="@dimen/margin_lg"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="@dimen/card_elevation">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/margin_md">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🌐 Language"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="@dimen/text_subtitle"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="@dimen/margin_md" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnChangeLanguage"
+                    style="@style/NammaMela.Button.Gold"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:text="@string/change_language" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

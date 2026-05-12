@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Mela</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="cast">Cast</string>
+    <string name="seats">Seats</string>
+    <string name="fan_wall">Fan Wall</string>
+    <string name="admin">Admin</string>
+    <string name="bookings">Tickets</string>
+
+    <!-- Home Screen -->
+    <string name="tonights_play">Tonight\'s Play</string>
+    <string name="live_tonight">🔴 LIVE TONIGHT</string>
+    <string name="book_now">Book Now</string>
+    <string name="view_cast">View Cast</string>
+    <string name="seats_available">Seats Available</string>
+    <string name="synopsis_title">Synopsis</string>
+
+    <!-- Cast Screen -->
+    <string name="cast_showcase">Cast Showcase</string>
+    <string name="cast_subtitle">Meet the stars of tonight\'s show</string>
+    <string name="tap_to_view">Tap to view details</string>
+
+    <!-- Seat Map -->
+    <string name="select_seats">Select Your Seats</string>
+    <string name="seats_booked_format">%d / %d Booked</string>
+    <string name="available">Available</string>
+    <string name="selected">Selected</string>
+    <string name="booked">Booked</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="cancel">Cancel</string>
+    <string name="seat_already_booked">This seat is already booked</string>
+    <string name="best_seat">🤖 AI Recommends: Seat %s</string>
+    <string name="no_seats_available">No seats available</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="ai_recommend_group">🤖 AI Recommend</string>
+
+    <!-- Booking -->
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="guest">Guest</string>
+    <string name="show_time_label">Show Time</string>
+    <string name="seats_label">Seats</string>
+    <string name="venue_label">Venue</string>
+    <string name="scan_qr_hint">Scan this QR at the entrance</string>
+    <string name="share_ticket">📤 Share Ticket</string>
+    <string name="back_to_home">🏠 Back to Home</string>
+    <string name="booking_history_title">My Tickets</string>
+    <string name="booking_history_subtitle">View your booking history</string>
+    <string name="no_bookings_yet">🎫 No bookings yet.\nBook seats to see your tickets here!</string>
+
+    <!-- Fan Wall -->
+    <string name="fan_wall_title">Fan Wall</string>
+    <string name="fan_wall_subtitle">Share your applause! 👏</string>
+    <string name="your_name">Your Name</string>
+    <string name="write_comment">Write your review…</string>
+    <string name="send">Send</string>
+    <string name="no_comments_yet">👏 Be the first to applaud!\nShare your thoughts about the show.</string>
+    <string name="comment_posted">Your review has been posted! 👏</string>
+    <string name="empty_comment_error">Please write a comment</string>
+    <string name="empty_name_error">Please enter your name</string>
+
+    <!-- Admin -->
+    <string name="admin_login_title">Manager Access</string>
+    <string name="admin_login_subtitle">Enter your PIN to manage the show</string>
+    <string name="enter_pin">PIN</string>
+    <string name="unlock">🔓 Unlock</string>
+    <string name="wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="admin_panel_title">Manager Panel</string>
+    <string name="logout">Logout</string>
+    <string name="play_name_hint">Play Name</string>
+    <string name="poster_url_hint">Poster Image URL</string>
+    <string name="duration_hint">Duration (e.g. 3 Hours)</string>
+    <string name="show_time_hint">Show Time (e.g. 7:30 PM)</string>
+    <string name="venue_hint">Venue</string>
+    <string name="generate_synopsis">🤖 Generate AI Synopsis</string>
+    <string name="synopsis_generated">AI Synopsis generated!</string>
+    <string name="add_cast_member">➕ Add Cast Member</string>
+    <string name="actor_name_hint">Actor Name</string>
+    <string name="actor_role_hint">Role</string>
+    <string name="actor_photo_hint">Photo URL</string>
+    <string name="remove">Remove</string>
+    <string name="new_pin_hint">New PIN</string>
+    <string name="change_pin">Change</string>
+    <string name="reset_seats">Reset Seats</string>
+    <string name="reset_seats_confirm">Reset all seat bookings? This cannot be undone.</string>
+    <string name="reset">Reset</string>
+    <string name="clear_fan_wall">Clear Fan Wall</string>
+    <string name="saved_successfully">✅ Saved successfully!</string>
+    <string name="seats_reset_success">✅ All seats have been reset!</string>
+    <string name="fan_wall_cleared">✅ Fan wall cleared!</string>
+    <string name="pin_changed">✅ PIN changed!</string>
+    <string name="upload_photo">📷 Upload Photo</string>
+    <string name="export_bookings_csv">📊 Export Bookings CSV</string>
+    <string name="export_fanwall_csv">📊 Export Fan Wall CSV</string>
+    <string name="export_cast_csv">📊 Export Cast CSV</string>
+    <string name="change_language">🌐 Change Language</string>
+    <string name="select_language">Select Language</string>
+    <string name="duration_label">Duration</string>
+    <string name="ai_synopsis">✨ AI Synopsis</string>
+    <string name="tap_to_view_detail">Tap to view details</string>
+</resources>
